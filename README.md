@@ -58,7 +58,7 @@ Some of the problems covered in this part include:
 
 📈 My Learning Journey
 
-This repository is part of my continuous Python learning journey. I am practicing programming questions step by step to strengthen my fundamentals before moving towards DSA and advanced programming concepts.
+This repository is part of my continuous Python learning journey. I am practicing programming questions step by step to strengthen my fundamentals before moving towards DSA and advanced programming concepts..
 
 ---
 
